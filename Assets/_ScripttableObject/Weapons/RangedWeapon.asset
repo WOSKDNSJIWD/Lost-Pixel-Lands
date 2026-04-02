@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f9097d185211d9449eafca8e3e07ee9, type: 3}
+  m_Name: RangedWeapon
+  m_EditorClassIdentifier: 
+  weaponName: "\u041B\u0443\u043A"
+  weaponType: 1
+  icon: {fileID: 0}
+  damage: 15
+  attackSpeed: 1
+  range: 12
+  knockbackForce: 0
+  attackAnimationName: 
+  attackSound: {fileID: 0}
+  projectilePrefab: {fileID: 4183833259507961806, guid: 6e1a94e4fb205034c9e5b9123ace0480, type: 3}
+  projectileSpeed: 20
